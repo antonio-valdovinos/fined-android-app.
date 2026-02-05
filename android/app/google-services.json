@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1073815383729",
+    "project_id": "m-emprende",
+    "storage_bucket": "m-emprende.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1073815383729:android:5cc14c4d7892d02fd67c90",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC-gHATX6Vb3qWK_YASiWMO-K7GJiOkwcs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
